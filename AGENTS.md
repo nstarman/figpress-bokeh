@@ -29,7 +29,7 @@ Versions are dates. A tag `vYYYY.MM.DD` (or `vYYYY.MM.DD.N`, N = 2, 3, … for a
 same day) publishes PyPI `YYYY.MM.DD[.N]`:
 
 ```bash
-python scripts/version.py set v2026.12.01     # writes src/figpress_bokeh/__init__.py
+python3 scripts/version.py set v2026.12.01     # writes src/figpress_bokeh/__init__.py
 git commit -am "Release v2026.12.01" && git tag v2026.12.01 && git push --follow-tags
 ```
 

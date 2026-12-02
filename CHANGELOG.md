@@ -5,6 +5,8 @@ same day.
 
 ## Unreleased
 
+## 2026.11.24
+
 The first release (feature 001): a paper's figure in Bokeh as one `build(target)`.
 
 - `@fb.figure(page, frame | margins, fonts | style)`; sizes in points (`fb.pt`, `fb.font`,

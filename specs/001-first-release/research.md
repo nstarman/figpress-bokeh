@@ -76,8 +76,10 @@ by headless Chrome) checked the print route; its findings are marked **Spike**.
   runs with first-run, sync, extension and update checks off and a persistent profile in
   figpress-bokeh's cache folder; a print then took ~2 s at first, but 5–20 s later, erratically, as
   desktop Chrome installed default web apps and did OS integration in the background. Puppeteer's
-  flag set did not settle it. Next to try (T047): Chrome for Testing, or one browser kept open. Prints take turns on a file lock, since one
-  profile cannot serve two Chromes and a showyourwork build runs figure scripts in parallel.
+  flag set did not settle it. On CI's Ubuntu runner each example builds in 2 s (T047), so this affects
+  only desktop Chrome on macOS; Chrome for Testing, or one browser kept open, is the fix to try if it
+  matters. Prints take turns on a file lock, since one profile cannot serve two Chromes and a
+  showyourwork build runs figure scripts in parallel.
 - **Spike**: a one-page PDF of the page size (280.08 × 120 pt before the fix-up), text is real
   text, and the font is embedded as a subset. Two things to resolve in Phase 1: Chrome embedded
   some glyphs as **Type 3** fonts next to the CID TrueType subset, and the rotated axis label
