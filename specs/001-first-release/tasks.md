@@ -167,15 +167,15 @@ resize keeps it; the single file works from disk with the network off
 
 - [X] T042 [US6] `.github/workflows/release.yml`: on `vYYYY.MM.DD[.N]`, check the version against the tag, build, publish with trusted publishing from environment `pypi`; skip a version already on PyPI (modelled on figpress-plotly's, PyPI only)
 - [X] T043 [US6] README.md (what it is, a figure, panels, the web figure, compare, limits, developing) and AGENTS.md layout and releasing sections, following figpress-plotly's
-- [ ] T044 [US6] Maintainer steps, not code: create the public GitHub repository `nstarman/figpress-bokeh`, register PyPI's pending trusted publisher, push the first tag
-- [ ] T045 [US6] After the first release: a pull request to figpress adding figpress-bokeh to `family.json` with `released: true`
+- [X] T044 [US6] Maintainer steps, not code: create the public GitHub repository `nstarman/figpress-bokeh`, register PyPI's pending trusted publisher, push the first tag (done: repo 2026-11-24, tag `v2026.11.24`, on PyPI as 2026.11.24)
+- [X] T045 [US6] After the first release: a pull request to figpress adding figpress-bokeh to `family.json` with `released: true` (nstarman/figpress#2, merged)
 
 ---
 
 ## Phase 9: Polish
 
 - [X] T046 [P] Check SC-004: the bands figure from figpress-plotly's example and from figpress-bokeh's, compared at 1 pt: all 25 elements agree, largest 0.84 pt (2026-11-24). Checked once, not in `tests/`: a test would need figpress-plotly as a development dependency
-- [ ] T047 [P] Time both examples' builds on CI (< 30 s each, plan's performance goal). On this Mac a print takes 5–20 s, erratically: desktop Chrome does background work (default web apps, OS integration). Try Chrome for Testing (`choreo_get_chrome`, a ~150 MB download, needs the maintainer's yes) or a browser kept open across prints
+- [X] T047 [P] Time both examples' builds on CI (< 30 s each, plan's performance goal): each builds in 2 s on CI's Ubuntu runner (2026-11-24). On the maintainer's Mac a print takes 5–20 s, erratically, because desktop Chrome does background work (default web apps, OS integration); Chrome for Testing (`choreo_get_chrome`, ~150 MB) is the fix to try if that matters
 - [X] T048 Run `quickstart.md` end to end and fix what it finds
 
 ---
