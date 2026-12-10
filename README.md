@@ -1,3 +1,9 @@
+> **This repository has moved.** figpress-bokeh is now developed in
+> [nstarman/figpress](https://github.com/nstarman/figpress), in
+> [`packages/figpress-bokeh`](https://github.com/nstarman/figpress/tree/main/packages/figpress-bokeh), with its full history.
+> Releases from 2026.12.10 are tagged `figpress-bokeh/vYYYY.MM.DD` there; this repository is archived and stays
+> readable, with its tags and releases up to 2026.11.24. Install as before: `pip install figpress-bokeh`.
+
 # figpress-bokeh
 
 A paper's figures in Bokeh. You write a figure once, and it gives both the print figure the paper
